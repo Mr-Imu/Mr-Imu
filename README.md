@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Imran 👋
 
-<!--
-**Mr-Imu/Mr-Imu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Red Team Analyst | Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate building my career in Cybersecurity, with a strong interest in Red Team Operations, Offensive Security, and Ethical Hacking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm focused on developing practical skills through hands-on labs, cybersecurity platforms, and continuous learning.
+
+### 🛡️ Cybersecurity Journey
+
+- Learning Linux and Networking fundamentals
+- Practising reconnaissance and network scanning with Nmap
+- Exploring Active Directory fundamentals
+- Learning Bash scripting for security automation
+- Building hands-on labs using Kali Linux, Ubuntu, and Windows 11
+- Completed Hack The Box: Meow and Fawn
+
+### 🧰 Current Knowledge
+
+- Linux Fundamentals
+- Networking Fundamentals
+- Nmap
+- Active Directory Fundamentals
+- Bash Scripting
+- Basic Wireshark
+- Python Fundamentals
+
+### 💻 Home Lab
+
+- Kali Linux
+- Ubuntu
+- Windows 11
+- Oracle VirtualBox
+
+### 🎯 Career Interests
+
+- Red Team Operations
+- Penetration Testing
+- Offensive Security
+- Application Security
+- Cloud Security
+- AI Security
+
+### 📚 Current Focus
+
+Building practical cybersecurity projects, documenting lab exercises, and strengthening my offensive security fundamentals.
+
+### 📫 Connect With Me
+
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/imran-a-cybersecurity)
+- **GitHub:** [Mr-Imu](https://github.com/Mr-Imu)
+
+---
+
+*"Learn. Practise. Document. Improve."*
